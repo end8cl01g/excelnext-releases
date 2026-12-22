@@ -1,1 +1,1 @@
-4df042f1bd3474cb0b4586acadaa133ca439d0fd9cb73435e828dfe2df60bea7  ExcelNext-0.2.0-r8.apk
+2a2b66f038b560a4081ba31c00204c51df48f0cc1ed48af5a119c41442dbfbb7  ExcelNext-0.3.0-r8.apk

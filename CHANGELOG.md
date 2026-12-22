@@ -1,5 +1,13 @@
 # Changelog — ExcelNext
 
+## v0.3.0 (2026-12-22)
+
+### Added
+- **Expanded languages (14 total: FIGS + CJK + extended)** — English, Español, Français, Italiano, Deutsch, 繁體中文, 简体中文, 日本語, 한국어, Português, Русский, العربية, हिन्दी, Tiếng Việt.
+- More → Language picker now uses a 4-column grid; selection applies immediately and persists across restarts.
+- Full UI localization for all 14 languages (workspace, Home, sheets, Explain/lint, Versions, Functions, status messages, explain diagnostics).
+- XLOOKUP: lookup_array / return_array dimension mismatch now returns #VALUE! even when the lookup value is missing (no skip to if_not_found), plus a static Explain lint warning showing both ranges/dimensions.
+
 ## v0.2.0 (2026-12-22)
 
 ### Added
