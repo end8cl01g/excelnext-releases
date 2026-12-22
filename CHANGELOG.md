@@ -1,5 +1,11 @@
 # Changelog — ExcelNext
 
+## v0.3.1 (2026-12-22)
+
+### Fixed
+- Function finder: all 49 function descriptions are now localized across all 14 languages (previously English-only), and function search matches localized descriptions as well as English names/descriptions.
+- Added localized function finder screenshot.
+
 ## v0.3.0 (2026-12-22)
 
 ### Added

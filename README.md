@@ -13,7 +13,7 @@
 - **Files** — open/import and save/export `.xlsx` and CSV via Android SAF; multi-sheet workbooks; local recent and snapshots.
 - **Beyond the basics** — step-by-step formula explain + lint (incl. volatile-function warning), local version history with side-by-side diff and restore, dark theme, function finder.
 - **Visual identity** — *Emerald Ledger* design system with custom icons, illustrations and adaptive app icon.
-- **14 languages (FIGS + CJK + extended)** — switch in-app from More → Language: English, Español, Français, Italiano, Deutsch, 繁體中文, 简体中文, 日本語, 한국어, Português, Русский, العربية, हिन्दी, Tiếng Việt (saved across restarts).
+- **14 languages (FIGS + CJK + extended)** — switch in-app from More → Language: English, Español, Français, Italiano, Deutsch, 繁體中文, 简体中文, 日本語, 한국어, Português, Русский, العربية, हिन्दी, Tiếng Việt (saved across restarts). Function descriptions and function search are localized too.
 
 ## Screenshots
 
@@ -40,7 +40,7 @@
 ## Download & install
 
 - GitHub Releases: <https://github.com/end8cl01g/excelnext-releases/releases/latest>
-- APK: `ExcelNext-0.3.0-r8.apk` (2.7 MB, R8-minified release build, Android 13+ / API 33+)
+- APK: `ExcelNext-0.3.1-r8.apk` (2.7 MB, R8-minified release build, Android 13+ / API 33+)
 - Package: `app.excelnext`
 - Checksum: see `SHA256SUMS.txt`
 
@@ -48,7 +48,7 @@
 
 **ADB**:
 ```bash
-adb install -r ExcelNext-0.3.0-r8.apk
+adb install -r ExcelNext-0.3.1-r8.apk
 ```
 
 > The APK is a release R8 build signed with an Android debug certificate for easy sideload/testing. A future production build will use a dedicated release certificate.
