@@ -13,6 +13,7 @@
 - **Files** — open/import and save/export `.xlsx` and CSV via Android SAF; multi-sheet workbooks; local recent and snapshots.
 - **Beyond the basics** — step-by-step formula explain + lint (incl. volatile-function warning), local version history with side-by-side diff and restore, dark theme, function finder.
 - **Visual identity** — *Emerald Ledger* design system with custom icons, illustrations and adaptive app icon.
+- **6 languages** — switch in-app from More → Language: English, 繁體中文, 简体中文, 日本語, 한국어, Español (saved across restarts).
 
 ## Screenshots
 
@@ -28,16 +29,18 @@
 | --- | --- |
 | ![Format](screenshots/format-sheet.png) | ![Sort & Filter](screenshots/sort-filter.png) |
 
-| Function finder | Design concept |
+| Function finder | Language settings |
 | --- | --- |
-| ![Functions](screenshots/function-finder.png) | ![Design concept](screenshots/design-concept.jpg) |
+| ![Functions](screenshots/function-finder.png) | ![Language settings](screenshots/language.png) |
+| **Design concept** | **Design components** |
+| ![Design concept](screenshots/design-concept.jpg) | ![Design components](screenshots/design-components.jpg) |
 
-More visual assets preview: `screenshots/design-components.jpg`.
+
 
 ## Download & install
 
 - GitHub Releases: <https://github.com/end8cl01g/excelnext-releases/releases/latest>
-- APK: `ExcelNext-0.1.0-r8.apk` (2.5 MB, R8-minified release build, Android 13+ / API 33+)
+- APK: `ExcelNext-0.2.0-r8.apk` (2.5 MB, R8-minified release build, Android 13+ / API 33+)
 - Package: `app.excelnext`
 - Checksum: see `SHA256SUMS.txt`
 
@@ -45,7 +48,7 @@ More visual assets preview: `screenshots/design-components.jpg`.
 
 **ADB**:
 ```bash
-adb install -r ExcelNext-0.1.0-r8.apk
+adb install -r ExcelNext-0.2.0-r8.apk
 ```
 
 > The APK is a release R8 build signed with an Android debug certificate for easy sideload/testing. A future production build will use a dedicated release certificate.
@@ -64,6 +67,7 @@ See `PRIVACY.md`.
 - Formula library: 49 core functions across math, stats, lookup, text, logical and date categories.
 - Not included in this build: `.xls` / `.xlsb` / ODS, charts, pivot tables, comments, Copilot/AI, cloud sync.
 - Tested on an Android 14 x86_64 device with real device screenshots above.
+- UI languages: English, 繁體中文, 简体中文, 日本語, 한국어, Español (More → Language).
 
 ## Changelog
 

@@ -1,5 +1,12 @@
 # Changelog — ExcelNext
 
+## v0.2.0 (2026-12-22)
+
+### Added
+- **Multilingual UI** — in-app language picker in More → Language with 6 languages: English, 繁體中文, 简体中文, 日本語, 한국어, Español. Selection applies immediately and persists across restarts.
+- Localized workspace, Home, Format / Sort & Filter / Find / More / Sheets sheets, Explain + lint steps, Version history, Functions screen and status messages.
+- New emerald language settings preview screenshot.
+
 ## v0.1.0 (Release 2026-12-22)
 
 ### Core spreadsheet
