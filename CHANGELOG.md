@@ -1,0 +1,31 @@
+# Changelog — ExcelNext
+
+## v0.1.0 (Release 2026-12-22)
+
+### Core spreadsheet
+- Virtualized 1,048,576 × 16,384 grid with selection, edit, formula bar, autocomplete and Cancel/Enter actions.
+- Formula engine with 49 core functions (math, stats, lookup, text, logical, date), cross-sheet references/ranges, errors and circular-reference detection.
+- Multi-sheet tabs (add / switch / rename / delete).
+- Formatting: bold, italic, underline, alignment, number formats (General, fixed 2dp, percent, currency, Date `yyyy-MM-dd`), font sizes, text color, fill, borders.
+- Sort & Filter: multi-column priority sort, text/numeric filter with sparse scan across all used rows.
+- Find & Replace, freeze panes, undo/redo (100 levels), copy/cut/paste.
+- `.xlsx` and CSV import/export through Android SAF, with multi-sheet, formulas + cached values, styles and frozen panes.
+- Local persistence, recent file and local version snapshots.
+
+### Beyond basic spreadsheet
+- Step-by-step formula explain and lint, including volatile-function warnings.
+- Local version history with snapshot timeline, side-by-side diff (Cell / Snapshot / Current) and safe restore.
+- Offline zero-sign-in design with no `INTERNET` permission.
+- Light / dark theme with high-contrast dark selected cell.
+- Function finder with search, categories, syntax hints and formula insertion.
+
+### Visuals & platform
+- Emerald Ledger visual direction, adaptive app icon, custom illustrations and feature icons.
+- Vector toolbar/top-bar icons.
+- Edge-to-edge safe insets for modern Android status/navigation bars.
+- R8 minified and resource-shrunk release build (~2.5 MB).
+
+### Known limitations
+- Only `.xlsx` and CSV files are supported (no `.xls`, `.xlsb` or ODS).
+- No charts, pivot tables, comments, cloud sync or AI features in this version.
+- Landscape layout and accessibility (TalkBack) are not yet fully verified.
