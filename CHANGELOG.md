@@ -1,5 +1,18 @@
 # Changelog — ExcelNext
 
+## v0.3.3 (2026-12-27)
+
+### Added
+- **Time number format** — Format sheet now includes a **Time** pill next to Date. Cells formatted as Time display 24-hour `h:mm` (for example `0.6805555556` → `16:20`, `0.7013888889` → `16:50`) using Excel's built-in `h:mm` format (`numFmtId` 20).
+- Time formatting works on formulas such as `=IF($F$2="OK",MOD($B$4,1),"")` and ordinary numeric cells; the raw serial/formula is preserved unchanged.
+- `.xlsx` export/import, local JSON persistence and relaunch all retain the Time format; custom `h:mm` / `hh:mm` format codes are also recognised on import.
+- Format sheet number-format pills now wrap into two clean rows so all six formats stay reachable on narrow screens.
+
+### Notes
+- Time-of-day is modulo 24 hours (`1.25` → `6:00`), rounded to the nearest minute; invalid or negative values display `#NUM!`.
+- This release focuses on 24-hour `h:mm`; elapsed duration formats like `[h]:mm`, `h:mm:ss`, AM/PM variants and aggregate-bar time formatting are not included yet.
+- Translations are machine-assisted and not sentence-by-sentence proofread; landscape layout and TalkBack are not yet fully verified.
+
 ## v0.3.2 (2026-12-27)
 
 ### Added

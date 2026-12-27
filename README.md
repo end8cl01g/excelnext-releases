@@ -8,7 +8,7 @@
 
 - **Offline & zero sign-in** — no account, no cloud, no `INTERNET` permission; all files stay in private app storage.
 - **Core spreadsheet** — virtual grid (1,048,576 × 16,384), selection/edit, formula bar with autocomplete, **178 core functions** across 9 categories (All, Math, Stats, Lookup, Text, Logical, Date, Info, Financial), cross-sheet references, date functions, errors and circular-reference detection.
-- **Formatting** — bold / italic / underline / alignment / number formats incl. Date / font size / text color / fill / borders.
+- **Formatting** — bold / italic / underline / alignment / number formats incl. Date (`yyyy-MM-dd`) and **Time (`h:mm`, e.g. `16:20`)** / font size / text color / fill / borders.
 - **Data tools** — multi-column priority sort, filter (no 10k cap), find & replace, freeze panes, undo/redo (100 levels), copy/cut/paste.
 - **Files** — open/import and save/export `.xlsx` and CSV via Android SAF; multi-sheet workbooks; local recent and snapshots.
 - **Beyond the basics** — step-by-step formula explain + lint (incl. volatile-function warnings and localized unsupported-function names), local version history with side-by-side diff and restore, dark theme, function finder.
@@ -42,6 +42,14 @@
 | --- | --- |
 | ![Sort & Filter](screenshots/sort-filter.png) | ![Functions](screenshots/function-finder.png) |
 
+| Time format — before | Time format — applied |
+| --- | --- |
+| ![Time format before](screenshots/time-format-before.png) | ![Time format applied](screenshots/time-format-applied.png) |
+
+| Time format after XLSX re-import | Function descriptions (zh-TW) |
+| --- | --- |
+| ![Time format reimported](screenshots/time-format-reimported.png) | ![Functions zh-TW](screenshots/functions-zh-tw.png) |
+
 | Language settings | Functions (zh-TW) |
 | --- | --- |
 | ![Language settings](screenshots/language.png) | ![Functions zh-TW](screenshots/functions-zh-tw.png) |
@@ -53,7 +61,7 @@
 ## Download & install
 
 - GitHub Releases: <https://github.com/end8cl01g/excelnext-releases/releases/latest>
-- APK: `ExcelNext-0.3.2-r8.apk` (3.0 MB, R8-minified release build, Android 13+ / API 33+)
+- APK: `ExcelNext-0.3.3-r8.apk` (3.0 MB, R8-minified release build, Android 13+ / API 33+)
 - Package: `app.excelnext`
 - Checksum: see `SHA256SUMS.txt`
 
@@ -61,7 +69,7 @@
 
 **ADB**:
 ```bash
-adb install -r ExcelNext-0.3.2-r8.apk
+adb install -r ExcelNext-0.3.3-r8.apk
 ```
 
 > The APK is a release R8 build signed with an Android debug certificate for easy sideload/testing. A future production build will use a dedicated release certificate.
@@ -77,6 +85,7 @@ See `PRIVACY.md`.
 ## Notes
 
 - Supported formats: `.xlsx` (formulas, cached values, styles, frozen panes, multiple sheets) and CSV.
+- Time format uses Excel's built-in `h:mm` style (`numFmtId 20`), rounds to the nearest minute and displays 24-hour time-of-day (`0.6805555556` → `16:20`).
 - Formula library: 178 core functions across Math (46), Stats (33), Text (30), Date (23), Info (16), Lookup (12), Logical (11) and Financial (7).
 - Not included in this build: dynamic arrays, `LAMBDA` / `LET`, `OFFSET` / `INDIRECT`, `.xls` / `.xlsb` / ODS, charts, pivot tables, comments, Copilot/AI, cloud sync.
 - Tested on an Android 14 x86_64 device with real device screenshots above.
